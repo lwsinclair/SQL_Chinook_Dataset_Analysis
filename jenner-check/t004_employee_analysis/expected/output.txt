@@ -1,0 +1,42 @@
+Nbr_of_employees
+----------------
+               8
+EmployeeId  emp_age  emp_tenure
+----------  -------  ----------
+       1.0     64.0        24.0
+       2.0     68.0        24.0
+       4.0     79.0        23.0
+       5.0     61.0        23.0
+EmployeeId  emp_age  emp_tenure
+----------  -------  ----------
+       1.0     64.0        24.0
+       2.0     68.0        24.0
+       3.0     53.0        24.0
+       4.0     79.0        23.0
+       5.0     61.0        23.0
+       6.0     53.0        23.0
+       7.0     56.0        22.0
+       8.0     58.0        22.0
+nbr_of_roles
+------------
+           5
+EmployeeId  FirstName  LastName                Title  emp_age  emp_tenure
+----------  ---------  --------  -------------------  -------  ----------
+       1.0     Andrew     Adams      General Manager     64.0        24.0
+       2.0      Nancy   Edwards        Sales Manager     68.0        24.0
+       3.0       Jane   Peacock  Sales Support Agent     53.0        24.0
+       4.0   Margaret      Park  Sales Support Agent     79.0        23.0
+       5.0      Steve   Johnson  Sales Support Agent     61.0        23.0
+       6.0    Michael  Mitchell           IT Manager     53.0        23.0
+       7.0     Robert      King             IT Staff     56.0        22.0
+       8.0      Laura  Callahan             IT Staff     58.0        22.0
+EmployeeId  FirstName  LastName  total_sales_of_employees
+----------  ---------  --------  ------------------------
+       5.0      Steve   Johnson                      39.6
+       4.0   Margaret      Park                     68.31
+       3.0       Jane   Peacock         71.27999999999999
+SupportRepId  FirstName  LastName  Sales2009
+------------  ---------  --------  ---------
+         4.0   Margaret      Park      28.71
+         5.0      Steve   Johnson      28.71
+         3.0       Jane   Peacock      21.78

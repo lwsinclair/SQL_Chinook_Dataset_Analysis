@@ -1,0 +1,52 @@
+                             Name                                                                 Composer  TrackId  Items_sold
+---------------------------------  -----------------------------------------------------------------------  -------  ----------
+                Balls to the Wall                                                                               2.0         2.0
+                Restless and Wild  F. Baltes/ R.A. Smith-Diesel/ S. Kaufman/ U. Dirkschneider & W. Hoffman      4.0         2.0
+            Put The Finger On You                                Angus Young/ Malcolm Young/ Brian Johnson      6.0         2.0
+                 Inject The Venom                                Angus Young/ Malcolm Young/ Brian Johnson      8.0         2.0
+                       Evil Walks                                Angus Young/ Malcolm Young/ Brian Johnson     10.0         2.0
+               Breaking The Rules                                Angus Young/ Malcolm Young/ Brian Johnson     12.0         2.0
+                      Dog Eat Dog                                Angus Young/ Malcolm Young/ Brian Johnson     16.0         2.0
+         Night Of The Long Knives                                Angus Young/ Malcolm Young/ Brian Johnson     20.0         2.0
+                          Go Down                                   Young/ Scott/ Young/ Johnson/ Williams     24.0         2.0
+                      Dog Eat Dog                                                    Young/ Young/ Johnson     28.0         2.0
+                         The Jack                                                      Young/ Young/ Scott     32.0         2.0
+      Dirty Deeds Done Dirt Cheap                                                      Young/ Young/ Scott     36.0         2.0
+                          Go Down                                   Young/ Scott/ Young/ Johnson/ Williams     42.0         2.0
+                  Shoot to Thrill                                                    Young/ Young/ Johnson     48.0         2.0
+                       Girlschool                                                      Young/ Young/ Scott     54.0         2.0
+     Hell Ain't a Bad Place to Be                                                    Young/ Young/ Johnson     60.0         1.0
+                         Sin City                                                      Young/ Young/ Scott     66.0         1.0
+   What Do You Do for Money Honey                                                    Young/ Young/ Johnson     72.0         1.0
+                    Gone Shootin'                                                      Young/ Young/ Scott     78.0         1.0
+                       Get It Hot                                                    Young/ Young/ Johnson     84.0         1.0
+If You Want Blood (You've Got It)                                                      Young/ Young/ Scott     90.0         1.0
+                         Overdose                                                      Young/ Young/ Scott     98.0         1.0
+                    Night Prowler                                                      Young/ Young/ Scott    106.0         1.0
+                   Touch Too Much                                                    Young/ Young/ Johnson    114.0         1.0
+                  She's Got Balls                                                      Young/ Young/ Scott    122.0         1.0
+                      School Days                                                      Young/ Young/ Scott    130.0         1.0
+          Rock 'n' Roll Damnation                                                      Young/ Young/ Scott    138.0         1.0
+          Beating Around the Bush                                                    Young/ Young/ Johnson    146.0         1.0
+              Shot Down in Flames                                                    Young/ Young/ Johnson    154.0         1.0
+                Whole Lotta Rosie                                                      Young/ Young/ Scott    162.0         1.0
+                Walk All Over You                                                    Young/ Young/ Johnson    170.0         1.0
+                           T.N.T.                                                      Young/ Young/ Scott    178.0         1.0
+                         Squealer                                                      Young/ Young/ Scott    186.0         1.0
+                  Love Hungry Man                                                    Young/ Young/ Johnson    194.0         1.0
+                    Problem Child                                                      Young/ Young/ Scott    202.0         1.0
+Name  GenreId  Items_sold
+----  -------  ----------
+Rock      1.0        50.0
+                    Name  MediaTypeId  Items_sold
+------------------------  -----------  ----------
+         MPEG audio file          1.0        46.0
+Protected AAC audio file          2.0         4.0
+TrackId  AlbumId  GenreId                                              Composer       Bytes  Quantity
+-------  -------  -------  ----------------------------------------------------  ----------  --------
+    1.0      1.0      1.0             Angus Young/ Malcolm Young/ Brian Johnson  11170334.0          
+    7.0      1.0      1.0             Angus Young/ Malcolm Young/ Brian Johnson   7636561.0          
+    9.0      1.0      1.0             Angus Young/ Malcolm Young/ Brian Johnson   6599424.0          
+   11.0      1.0      1.0             Angus Young/ Malcolm Young/ Brian Johnson   6566314.0          
+    5.0      3.0      1.0                            Deaffy & R.A. Smith-Diesel   6290521.0          
+    3.0      3.0      1.0  F. Baltes/ S. Kaufman/ U. Dirkschneider & W. Hoffman   3990994.0          

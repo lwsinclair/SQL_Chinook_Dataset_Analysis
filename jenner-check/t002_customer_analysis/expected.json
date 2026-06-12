@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T16:47:12.853228Z",
+  "_captured_run_id": "r_019ebcb8d5f17b928ba7fccd6736deff",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.chinook_customers",
+    "NOTE: Processing inline DATALINES (21 lines)",
+    "NOTE: Read 21 rows from DATALINES.",
+    "NOTE: Wrote work.chinook_customers (21 rows, 13 columns).",
+    "NOTE: DATA work.chinook_invoices"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

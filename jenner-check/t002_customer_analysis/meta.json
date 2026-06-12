@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_customer_analysis",
+  "source_file": "Individual Assignement - No\u00e9mie GAUTIER.sas",
+  "source_blob_sha": "047c0fb7e48dc3ca4f5fc368505f867b8d6f702c",
+  "source_commit": "2c70c5a133cacde579c43fcd412967f348613370",
+  "tier": "real_data",
+  "notes": "Customer intelligence: count, RFM analysis, geographic market breakdown, and USA vs Non-USA revenue split using multi-table PROC SQL joins."
+}
